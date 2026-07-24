@@ -1,0 +1,32 @@
+﻿l_french:
+
+ trait_divinity_trait:0 "Divinité"
+ trait_divinity_trait_desc:0 "Ce personnage est un être divin - un Dieu ou une Déesse, doté des grands pouvoirs de création, de destruction et de manipulation."
+
+ trait_eternal_trait:0 "Éternel"
+ trait_eternal_trait_desc:0 "Ce personnage est un éternel - un récipiendaire de l'[eternity|E]. Il ne vieillira jamais et ne dépérira pas, servant sa Divinité jusqu'à ce qu'il meure par violence, maladie, ou les ravages du destin."
+
+ trait_reborn_trait:0 "Ressuscité"
+ trait_reborn_trait_desc:0 "Ce personnage a reçu la bénédiction de la [rebirth|E], et compte parmi les rangs des ressuscités - serviteurs d'élite de leur Divinité, qui reviennent à la vie à chaque mort pour la servir à nouveau. Malheureusement, à chaque mort, cela a un coût pour leur esprit, et certaines choses se perdent - souvenirs, relations avec autrui, et plus encore.\nLes ressuscités souffrent d'une grande malédiction - l'âge. Ils vieillissent et meurent comme n'importe quel mortel avec le temps, chaque cycle blessant davantage leur psyché."
+
+ trait_true_immortal_trait:0 "Véritable Immortel"
+ trait_true_immortal_trait_desc:0 "Ce personnage est un Véritable Immortel - un être rare et puissant. Il combine les bénédictions de la [rebirth|E] et de l'[eternity|E] pour créer un immortel qui ne vieillit pas - et qui revient également à chaque mort."
+
+ trait_avatar_1: "[avatar|E] : Épuisé"
+ trait_avatar_1_desc: "Un corps fait d'essence divine, relié à une [divinity|E] infinie. L'Avatar est très affaibli, au bord de la dissipation complète - il n'est plus immortel, et la prochaine mort l'achèvera définitivement."
+ trait_avatar_2: "[avatar|E] : Stable"
+ trait_avatar_2_desc: "Un corps fait d'essence divine, relié à une [divinity|E] infinie. L'Avatar est stable, mais pas exceptionnellement puissant - à mesure que la divinité gagne en puissance, il grandira en force."
+ trait_avatar_3: "[avatar|E] : Grandissant"
+ trait_avatar_3_desc: "Un corps fait d'essence divine, relié à une [divinity|E] infinie. L'Avatar gagne en puissance, représentant la force d'une divinité en pleine ascension."
+ trait_avatar_4: "[avatar|E] : Potent"
+ trait_avatar_4_desc: "Un corps fait d'essence divine, relié à une [divinity|E] infinie. L'Avatar est particulièrement potent, possédant des pouvoirs surhumains."
+ trait_avatar_5: "[avatar|E] : Majestueux"
+ trait_avatar_5_desc: "Un corps fait d'essence divine, relié à une [divinity|E] infinie. L'Avatar rayonne d'une puissance à peine contenue."
+ trait_avatar_6: "[avatar|E] : Ascendant"
+ trait_avatar_6_desc: "Un corps fait d'essence divine, relié à une [divinity|E] infinie. L'Avatar est une véritable manifestation de la divinité, une créature terrible et effrayante."
+
+ trait_perpendicularity_avatar: "Avatar de Perpendicularité"
+ trait_perpendicularity_avatar_desc: "L'avatar humain d'une [perpendicularity|E] - bien qu'immortel, il ne peut jamais quitter le comté."
+
+ trait_prophet_manifestation: "Prophète Divin"
+ trait_prophet_manifestation_desc: "Ce mortel est un [prophet|E], l'élu personnel d'une [divinity|E]."

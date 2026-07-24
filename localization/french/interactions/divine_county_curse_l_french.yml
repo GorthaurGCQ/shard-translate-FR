@@ -1,0 +1,7 @@
+﻿l_french:
+ county_curse_interaction: "Malédiction de Comté"
+ county_curse_interaction_desc: "Abattez une terrible malédiction sur les terres de [recipient.GetShortUINameNoTooltip], transformant des comtés jadis prospères en de pâles reflets d'eux-mêmes."
+ county_curse_of_destitution_option: "Malédiction de la Misère"
+ county_curse_of_ruin_option: "Malédiction de la Ruine"
+ county_curse_of_death_option: "Malédiction de la Mort"
+ county_curse_of_weakness_option: "Malédiction de la Faiblesse"

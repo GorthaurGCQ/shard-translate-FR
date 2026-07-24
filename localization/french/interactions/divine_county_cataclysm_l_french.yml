@@ -1,0 +1,13 @@
+﻿l_french:
+ county_cataclysm_interaction: "Cataclysme"
+ county_cataclysm_interaction_desc: "Apportez une désolation divine sur les terres de [recipient.GetShortUINameNoTooltip], détruisant et tuant tout ce qui se trouve sur votre chemin."
+ county_cataclysm_minor_option: "Cataclysme Mineur"
+ county_cataclysm_major_option: "Cataclysme Majeur"
+ county_cataclysm_apocalyptic_option: "Cataclysme Apocalyptique"
+ HURT_OR_KILL: "Les personnages du comté risquent d'être blessés, voire de mourir - plus le Cataclysme est sévère, plus il y aura de victimes. Les personnages de rang élevé et les [invested|E] sont mieux protégés du danger."
+ HURT_ARMIES: "Les armées présentes sur le lieu subiront des pertes."
+ RANDOM_HOLDING_DESTROYED: "Une place forte aléatoire (si disponible) sera détruite."
+ ALL_HOLDINGS_DESTROYED: "Toutes les places fortes non capitales seront détruites."
+ GENERAL_MINOR_DESC: "Provoquer une destruction mineure sur un comté."
+ GENERAL_MAJOR_DESC: "Provoquer une destruction majeure sur un comté, et dans une moindre mesure sur ceux qui l'entourent."
+ GENERAL_APOCALYPTIC_DESC: "Déchaînez le courroux du divin sur le comté, le rendant totalement inutilisable. Les comtés environnants seront durement touchés, et ceux qui les entourent le seront légèrement."

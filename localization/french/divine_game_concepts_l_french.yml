@@ -1,0 +1,40 @@
+﻿l_french:
+ game_concept_rebirth: "Renaissance"
+ game_concept_rebirth_desc: "Une puissante bénédiction qu'une divinité peut accorder à ses fidèles, leur permettant de revenir d'entre les morts - à un certain prix. La Divinité reforge le fidèle, le refaçonnant à partir de sa propre énergie ineffable. Par la suite, chaque fois que le Ressuscité meurt, il revient - jeune et fort, conservant l'essentiel de ses capacités et de son pouvoir.\n\nCertaines choses sont conservées - ses caractéristiques et traits, son apparence, ses artéfacts. D'autres sont perdues, cependant - les relations, les opinions et autres futilités de la condition mortelle.\n\nDe plus, chaque retour met à rude épreuve l'esprit immortel - avec le temps, le stress de mourir et de revenir finit par submerger de nombreux Ressuscités, après quelques cycles."
+ 
+ game_concept_eternity: "Éternité"
+ game_concept_eternity_desc: "Pour ceux ainsi bénis par le divin, l'éternité les attend - car ils ne vieillissent plus, figés dans le temps - éternels. Ils ne vieilliront pas, mais cela ne les rend pas véritablement immortels - une lame ou une maladie peut encore les abattre, tout comme les cruels caprices du destin."
+
+ game_concept_investment: "Niveau d'Investissement"
+ game_concept_invested: "Investi"
+ game_concept_investment_desc: "Lorsqu'une divinité insuffle du pouvoir à un mortel - que ce soit une bénédiction, l'immortalité, ou même une malédiction, cela change le mortel en question. Plus la divinité investit de pouvoir en une personne, moins celle-ci reste humaine - et plus elle devient #bold divine#! !\n\nC'est une arme à double tranchant - car si une personne au Niveau d'Investissement élevé est mieux protégée contre les malédictions et les nuisances provenant d'autres divinités, elle est aussi plus difficile à bénir. Chaque Niveau d'Investissement augmente le coût en puissance divine de tout pouvoir utilisé sur le mortel, augmentant ainsi le coût en piété."
+
+ game_concept_faith_harvesting: "Récolte de Foi"
+ game_concept_faith_harvesting_desc: "Les divinités bénéficient de la foi des mortels. Une étincelle glorieuse cachée dans leur cœur, leur âme, ou simplement une pensée créant la réalité - les théories sont nombreuses quant à la raison pour laquelle des êtres infinis tirent leur pouvoir des humains.\n\nLe moyen le plus courant pour les divinités de récolter la foi des mortels est de convertir leurs comtés. Chaque comté apporte au dieu un peu plus de pouvoir."
+
+ game_concept_divinity: "Divinité"
+ game_concept_divinity_desc: "Ce personnage est un être divin - un Dieu ou une Déesse, doté des grands pouvoirs de création, de destruction et de manipulation."
+
+ game_concept_manifestation: "Manifestation"
+ game_concept_manifestation_desc: "Une divinité est un être infini, dont le pouvoir est absolu et insondable. Cependant, ce pouvoir ne peut pas se manifester entièrement dans le monde à la fois - une divinité a besoin d'un lien, ou d'un point focal à travers lequel canaliser son pouvoir. C'est pour cela que les êtres divins possèdent des Manifestations - des moyens de se connecter au monde et d'y exercer leur pouvoir."
+
+ game_concept_avatar: "Avatar"
+ game_concept_avatar_desc: "Un Avatar est une [manifestation|E] par laquelle une Divinité crée un corps physique à partir de son essence divine. Ces corps sont des choses terribles et puissantes, capables de surpasser les mortels qui les entourent et d'anéantir des armées. Ils sont également presque immortels - tant que la divinité maintient son Niveau de Piété. Plus le niveau de piété de la divinité augmente, plus l'avatar devient puissant.\n\nEn contrepartie, un corps aussi puissant demande beaucoup d'énergie à entretenir, ce qui pèse sur l'énergie de la Divinité."
+
+ game_concept_perpendicularity: "Perpendicularité"
+ game_concept_perpendicularity_desc: "Une Perpendicularité est une [manifestation|E] par laquelle une Divinité s'investit dans une terre, créant un lien puissant et profond avec elle. Le comté investi change pour s'accorder à la nature de la divinité, et devient un puissant phare de divinité.\n\nLa divinité peut également créer un corps humain limité, mais immortel - un corps qui, bien que puissant, ne peut quitter le comté investi - ce qui limite son utilité.\n\nIl existe un autre inconvénient majeur - si jamais le comté investi venait à être conquis, la divinité perdrait son lien avec le monde - mourant de fait."
+
+ game_concept_prophet: "Prophète"
+ game_concept_prophet_desc: "Un Prophète est une [manifestation|E] par laquelle une Divinité choisit un mortel pour être son Prophète - et forge avec lui un lien profond et personnel. Grâce à ce lien, une divinité peut exercer ses pouvoirs sur le monde. Le Prophète est un mortel comme un autre, ce qui signifie qu'il peut être béni ou maudit, mais pas rendu immortel. Si le Prophète meurt, son héritier peut prendre sa place."
+
+ game_concept_monster: "Monstre"
+ game_concept_monster_desc: "Un combattant grand et terrible. Les dragons, titans et demi-dieux transformés appartiennent à cette catégorie. Généralement créés par des Divinités ou une magie puissante, les mortels devraient craindre d'affronter des monstres au combat."
+
+ game_concept_dominion: "Domination"
+ game_concept_dominion_desc: "Une Divinité exerce sa Domination sur certains mortels - ceux qui la suivent, incarnent les valeurs de sa confession, ou pénètrent dans son royaume. Sur ces mortels, user de puissance divine est plus aisé. À l'inverse, les mortels qui s'opposent à elle - hérétiques, souverains étrangers, ennemis - sont plus difficiles à affecter. Une divinité serait avisée de plutôt les écraser sous les armes de ses fidèles.\n\n#P + Posséder des traits vertueux envers votre confession\n+ Le mortel se trouve physiquement dans votre royaume\n+ Le personnage est votre vassal#!\n\n#N - Le personnage est d'une confession différente\n- Le personnage est d'une confession hostile\n- Le personnage est en guerre contre la Divinité\n\n#!"
+
+ game_concept_prayer: "Prière"
+ game_concept_prayer_desc: "Les mortels font face à divers problèmes durant leurs courtes vies - famine, peste, guerre, misère et bien plus. D'autres sont simplement ambitieux ou avides, désirant plus que ce qu'ils possèdent déjà. Lorsque ces mortels deviennent désespérés, ils se tournent souvent vers le divin - c'est alors que naît une prière. Le mortel accomplit un rituel pour attirer l'attention de la [divinity|e], qui peut alors décider ou non d'exaucer le souhait du mortel.\n\nSi la [divinity|e] accorde la requête du mortel, celui-ci lui devient plus loyal - et se convertira à sa confession s'il pratique actuellement une religion différente. Si la [divinity|e] refuse, le mortel deviendra mécontent, pouvant potentiellement commettre une hérésie.\n\nUne divinité peut ajuster le nombre de prières qu'elle reçoit en utilisant l'interaction « Gestion des Prières » sur elle-même. Les dieux plus puissants recevront davantage de prières."
+
+ game_concept_devoted: "Dévot"
+ game_concept_devoted_desc: "Les Dévots sont les mortels les plus proches d'une divinité - et ceux qui peuvent causer sa perte. Une divinité doit avoir des Dévots pour rester connectée au monde - et si elle perd le dernier d'entre eux, elle sera détachée, mourant essentiellement. Les Divinités [perpendicularity|E] sont protégées par leur investissement dans la terre, et les [prophet|E] servent de dévot à leur Divinité. Les divinités rivales cherchent souvent à convertir ou tuer les dévots des dieux rivaux, car cela les affaiblira, voire les tuera. Le niveau de piété maximal d'une divinité est déterminé par son nombre de Dévots.\n\nLes Dévots génèrent également de la Piété pour leur divinité, en fonction de leurs traits, de leur immortalité et de leur niveau d'investissement.\n\nUne divinité peut avoir un maximum de 6 Dévots - de nouveaux peuvent être obtenus en répondant à des prières. Vous pouvez consulter les Dévots connus des divinités (y compris les vôtres) en utilisant l'interaction « Menu Divin » sur elles. Les Dévots des autres divinités sont des secrets, et vous devrez d'abord les découvrir par les moyens habituels."

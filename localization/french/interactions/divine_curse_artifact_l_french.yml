@@ -1,0 +1,3 @@
+﻿l_french:
+ curse_artifact_interaction: "Maudire un Artéfact"
+ curse_artifact_interaction_desc: "Jetez une malédiction de votre choix sur un artéfact choisi dans l'inventaire de [recipient.GetShortUINameNoTooltip], empoisonnant la relique de votre courroux divin pour quiconque la portera."

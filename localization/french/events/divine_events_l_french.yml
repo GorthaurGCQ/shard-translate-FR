@@ -1,0 +1,30 @@
+﻿l_french:
+ divine_creation.0001.title: "Devenir une [divinity|E]"
+ divine_creation.0001.desc: "Le premier pas sur votre voie divine - choisir votre [manifestation|E], la manière par laquelle vous vous connectez et influez sur le monde.\n\nLes choix disponibles sont [avatar|E], [perpendicularity|E] et [prophet|E]."
+ divine_creation.0001.a: "Avatar"
+ divine_creation.0001.b: "Perpendicularité"
+ divine_creation.0001.c: "Prophète"
+
+ divine_creation.0002.title: "Shards : Les Bases"
+ divine_creation.0002.desc: "Bonjour et bienvenue dans Shards ! Le mod est devenu un peu complexe, alors j'ai pensé qu'un petit rappel sur son fonctionnement pourrait vous être utile. \n\nPour commencer, vous pouvez devenir une divinité en utilisant une décision nommée « Devenir une Divinité ». Cela vous donnera une [manifestation|E] - un [avatar|E], une [perpendicularity|E] ou un [prophet|E]. Chacune a ses propres forces et faiblesses, alors choisissez judicieusement.\n\nVous devez avoir au moins un [devoted|E] pour rester connecté au monde - si vous perdez le dernier, vous mourrez. Vous pouvez obtenir de nouveaux dévots en répondant aux [prayer|E] des mortels.\n\nVotre niveau de piété est déterminé par votre nombre de dévots - plus vous en avez, plus votre niveau de piété maximal est élevé. La piété alimente vos pouvoirs divins, alors gardez un œil dessus !\n\nVous pouvez consulter vos dévots et gérer les prières en utilisant l'interaction « Menu Divin » sur vous-même. Vous pouvez aussi l'utiliser sur d'autres divinités pour voir leurs dévots connus (si vous les avez déjà découverts). C'est l'un des principaux moyens de combattre d'autres divinités - en convertissant ou en tuant leurs [devoted|E].\n\nVous disposez de nombreux pouvoirs en tant que divinité, tous représentés par des interactions de personnage. N'oubliez pas de convertir des comtés à votre confession pour la [faith_harvesting|E] !\n\nJe vous recommande vivement de lire les concepts de jeu présents dans cet événement, et en général - ils expliquent le fonctionnement de tout cela. Bonne chance, et que votre règne divin soit long et glorieux !"
+ divine_creation.0002.a: "Je comprends."
+ 
+ cataclysm_events.0001.title: "Cataclysme : Mineur"
+ cataclysm_events.0001.desc: "Une divinité courroucée a déclenché un cataclysme sur votre position. Les mortels tentent d'échapper à la destruction, et même vous êtes en danger !"
+ cataclysm_events.0001.a: "Damnation !"
+
+ cataclysm_events.0002.title: "Cataclysme : Majeur"
+ cataclysm_events.0002.desc: "Une divinité courroucée a déclenché un cataclysme sur votre position. Les mortels tentent d'échapper à la destruction, et même vous êtes en danger !"
+ cataclysm_events.0002.a: "Damnation !"
+
+ cataclysm_events.0003.title: "Cataclysme : Apocalyptique"
+ cataclysm_events.0003.desc: "Une divinité courroucée a déclenché un cataclysme sur votre position. Les mortels tentent d'échapper à la destruction, et même vous êtes en danger !"
+ cataclysm_events.0003.a: "Damnation !"
+
+ cataclysm_events.0004.title: "Cataclysme"
+ cataclysm_events.0004.desc: "C'est fait - votre courroux, manifesté sous la force de votre choix, s'est abattu sur [target.GetName], apportant mort et destruction. Un tremblement de terre, une tempête d'horreur, un rayon de lumière ardent ou une pluie de feu venue des cieux - la forme importe peu aux morts, ni à ceux qui restent pour se souvenir d'eux."
+ cataclysm_events.0004.a: "Mon Jugement, rendu."
+
+ divine_death.0001.title: "La Fin"
+ divine_death.0001.desc: "La mort vient nous chercher tous - même les véritables immortels finissent par attirer le courroux d'une divinité et ainsi connaître leur fin.\n\nLes divinités sont différentes. Elles sont des forces incomparables, éternelles et infinies. Mais leur lien avec notre monde, lui, ne l'est pas. Vous avez perdu votre dernier [devoted|E], vous laissant sans attache.\n\nPeut-être qu'un jour vous parviendrez à créer une nouvelle manifestation en ce monde. D'ici là, vous êtes aussi proche de la mort qu'une divinité peut l'être."
+ divine_death.0001.a: "....."

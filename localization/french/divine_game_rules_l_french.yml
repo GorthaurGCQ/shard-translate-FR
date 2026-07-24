@@ -1,0 +1,13 @@
+﻿l_french:
+ rule_ai_gods:0 "Dieux IA"
+ setting_ai_gods_exist:1 "Les Dieux IA Existent"
+ setting_ai_gods_exist_desc:0 "Certaines confessions du monde seront dirigées par une Divinité."
+ setting_ai_gods_dont_exist:1 "Aucune Autre Divinité"
+ setting_ai_gods_dont_exist_desc:0 "Aucun autre dieu - le monde est votre terrain de jeu."
+ setting_every_faith_has_god:0 "Chaque Confession a un Dieu"
+ setting_every_faith_has_god_desc:0 "Chaque confession sera dirigée par une Divinité. NON RECOMMANDÉ"
+ rule_die_on_last_devoted:0 "Mourir au Dernier Dévot"
+ setting_die_on_last_devoted:0 "Mourir au Dernier Dévot"
+ setting_die_on_last_devoted_desc:0 "Une Divinité meurt définitivement lorsqu'elle perd son dernier fidèle Dévot."
+ setting_dont_die_on_last_devoted:0 "Ne Pas Mourir au Dernier Dévot"
+ setting_dont_die_on_last_devoted_desc:0 "Une Divinité ne meurt pas lorsqu'elle perd son dernier fidèle Dévot."

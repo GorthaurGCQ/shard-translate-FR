@@ -1,0 +1,10 @@
+﻿l_french:
+ heal_harm_interaction: "Guérir\\Blesser"
+ heal_harm_interaction_desc: "Utilisez votre puissance divine pour guérir [recipient.GetShortUINameNoTooltip], ou pour lui infliger un mal terrible."
+ heal_option: "Guérir"
+ illness_option: "Infliger une Maladie"
+ injure_option: "Blesser"
+ severly_injure_option: "Blesser Gravement"
+ smite_option: "Foudroyer !"
+ GAIN_TWO_WOUNDS: "[recipient.GetShortUINameNoTooltip] gagnera deux niveaux de blessures."
+ WILL_NOT_RETURN: "Le personnage sera définitivement tué - même s'il est béni par la [rebirth|E]."

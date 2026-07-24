@@ -1,0 +1,137 @@
+﻿l_french:
+ # Machination : Convertir un Comté
+ convert_county_scheme: "Convertir un Comté"
+ convert_county_scheme_action: "Convertir un Comté"
+ convert_county_scheme_desc: "Je vais œuvrer secrètement pour convertir l'un des comtés de [SCHEME.GetTargetCharacter.GetShortUINameNoTooltip] à ma confession."
+ convert_county_scheme_general_desc: "$convert_county_scheme$ est une [secret_scheme|E] basée sur l'[learning|E], visant à convertir l'un des comtés de la [scheme_target|E] à la confession du [scheme_owner|E].\n\nLa réussite dépend principalement de votre compétence en [learning|E] et de la dévotion de la cible envers sa confession. Si l'affaire est découverte, les conséquences peuvent être sévères, allant de l'emprisonnement à la blessure, voire à la mort."
+ CONVERT_COUNTY_SCHEME_SUCECSS_DESC: "A converti avec succès un comté à votre confession"
+ CONVERT_COUNTY_SCHEME_DISCOVERY_DESC: "Vous n'êtes pas exposé pour avoir secrètement converti un comté"
+
+ # Réussite/Échec de la Machination
+ convert_county_scheme_success_title: "Conversion du Comté Réussie"
+ convert_county_scheme_success_desc: "Vous avez converti avec succès l'un des comtés de [target.GetTitledFirstName] à votre confession !"
+
+ convert_county_scheme_divinity_success_title: "Comté Converti par un Dévot"
+ convert_county_scheme_divinity_success_desc: "Votre dévot [owner.GetTitledFirstName] a converti avec succès l'un des comtés de [target.GetTitledFirstName] à votre confession !"
+
+ convert_county_scheme_failure_title: "Échec de la Conversion du Comté"
+ convert_county_scheme_failure_desc: "Votre tentative de convertir le comté de [target.GetTitledFirstName] a échoué."
+
+ convert_county_scheme_divinity_failure_title: "Échec de la Conversion du Comté"
+ convert_county_scheme_divinity_failure_desc: "Votre dévot [owner.GetTitledFirstName] a échoué à convertir l'un des comtés de [target.GetTitledFirstName] à votre confession."
+
+ # Machination Invalidée
+ convert_county_scheme_invalidated_title: "Machination de Conversion de Comté Invalidée"
+
+ # Découverte de la Machination - Issue Fatale
+ convert_county_scheme_failed_death_title: "Échec Fatal du Dévot"
+ convert_county_scheme_failed_death_desc: "Votre dévot [owner.GetTitledFirstName] a tenté de convertir un comté de [target.GetTitledFirstName] à votre confession, mais la machination a été découverte et [owner.GetSheHe] en a payé le prix ultime."
+
+ # Découverte de la Machination - Blessure
+ convert_county_scheme_failed_injury_title: "Dévot Blessé"
+ convert_county_scheme_failed_injury_desc: "Votre dévot [owner.GetTitledFirstName] a tenté de convertir un comté de [target.GetTitledFirstName] à votre confession, mais la machination a été découverte et [owner.GetSheHe] a été blessé dans les suites de l'affaire."
+
+ # Découverte de la Machination - Sans Conséquence
+ convert_county_scheme_failed_title: "Machination du Dévot Découverte"
+ convert_county_scheme_failed_desc: "Votre dévot [owner.GetTitledFirstName] a tenté de convertir un comté de [target.GetTitledFirstName] à votre confession, mais la machination a été découverte. Heureusement, [owner.GetSheHe] s'en est sorti indemne."
+
+ # Machination : Faire Prier un Personnage
+ make_character_pray_to_divinity_scheme: "Faire Prier un Personnage"
+ make_character_pray_scheme_action: "Faire Prier un Personnage"
+ make_character_pray_scheme_desc: "Je vais subtilement influencer [SCHEME.GetTargetCharacter.GetShortUINameNoTooltip] pour qu'il prie ma divinité."
+ make_character_pray_scheme_general_desc: "$make_character_pray_to_divinity_scheme$ est une [secret_scheme|E] basée sur la [diplomacy|E], visant à influencer subtilement la [scheme_target|E] pour qu'elle prie votre divinité.\n\nLa réussite dépend de votre compétence en [diplomacy|E]. Le [zeal|E] de la cible peut vous aider ou vous nuire selon qu'elle partage votre confession ou non."
+ MAKE_CHARACTER_PRAY_SCHEME_SUCCESS_DESC: "A poussé avec succès la cible à prier votre divinité"
+ MAKE_CHARACTER_PRAY_SCHEME_DISCOVERY_DESC: "Vous n'êtes pas exposé pour avoir tenté d'influencer quelqu'un à prier"
+
+ # Réussite/Échec de la Machination
+ make_character_pray_scheme_success_title: "Machination de Prière Réussie"
+ make_character_pray_scheme_success_desc: "Vous avez influencé avec succès [target.GetTitledFirstName] pour qu'il prie votre divinité !"
+
+ make_character_pray_scheme_divinity_success_title: "Prière Reçue"
+ make_character_pray_scheme_divinity_success_desc: "Votre dévot [owner.GetTitledFirstName] a influencé avec succès [target.GetTitledFirstName] pour qu'il vous prie !"
+
+ make_character_pray_scheme_failure_title: "Échec de la Machination de Prière"
+ make_character_pray_scheme_failure_desc: "Votre tentative de faire prier [target.GetTitledFirstName] votre divinité a échoué."
+
+ make_character_pray_scheme_divinity_failure_title: "Échec de la Machination de Prière"
+ make_character_pray_scheme_divinity_failure_desc: "Votre dévot [owner.GetTitledFirstName] a échoué à faire prier [target.GetTitledFirstName]."
+
+ # Machination Invalidée
+ make_character_pray_scheme_invalidated_title: "Machination de Prière Invalidée"
+
+ # Découverte de la Machination - Issue Fatale
+ make_character_pray_scheme_failed_death_title: "Échec Fatal du Dévot"
+ make_character_pray_scheme_failed_death_desc: "Votre dévot [owner.GetTitledFirstName] a tenté de faire prier [target.GetTitledFirstName] envers vous, mais la machination a été découverte et [owner.GetSheHe] en a payé le prix ultime."
+
+ # Découverte de la Machination - Blessure
+ make_character_pray_scheme_failed_injury_title: "Dévot Blessé"
+ make_character_pray_scheme_failed_injury_desc: "Votre dévot [owner.GetTitledFirstName] a tenté de faire prier [target.GetTitledFirstName] envers vous, mais la machination a été découverte et [owner.GetSheHe] a été blessé dans les suites de l'affaire."
+
+ # Découverte de la Machination - Sans Conséquence
+ make_character_pray_scheme_failed_title: "Machination du Dévot Découverte"
+ make_character_pray_scheme_failed_desc: "Votre dévot [owner.GetTitledFirstName] a tenté de faire prier [target.GetTitledFirstName] envers vous, mais la machination a été découverte. Heureusement, [owner.GetSheHe] s'en est sorti indemne."
+
+ # Modificateurs de Machination
+ SCHEME_TARGET_SAME_FAITH_ZEALOUS: "Zèle de la Cible (Même Confession)"
+ SCHEME_TARGET_DIFFERENT_FAITH_ZEALOUS: "Zèle de la Cible (Confession Différente)"
+ SCHEME_STEWARDSHIP_BONUS: "Compétence d'Intendance"
+ DIVINE_SCHEME_SECRECY_BONUS: "Guidance Divine"
+
+ # Machination : Inciter une Rébellion Religieuse
+ incite_faith_rebellion_scheme: "Inciter une Rébellion Religieuse"
+ incite_faith_rebellion_scheme_action: "Inciter une Rébellion Religieuse"
+ incite_faith_rebellion_scheme_desc: "Je vais secrètement organiser une rébellion contre [SCHEME.GetTargetCharacter.GetShortUINameNoTooltip], menée par un prétendant de ma confession."
+ incite_faith_rebellion_scheme_general_desc: "$incite_faith_rebellion_scheme$ est une [hostile_scheme|E] et [secret_scheme|E] basée sur le [martial|E], visant à inciter une rébellion contre la [scheme_target|E].\n\nLa réussite dépend de votre compétence en [martial|E]. Un duel martial détermine la force des troupes rebelles. Si l'affaire est découverte, vous serez emprisonné et pourriez subir d'autres conséquences graves, allant jusqu'à la mort ou la blessure."
+ INCITE_FAITH_REBELLION_SCHEME_SUCCESS_DESC: "A incité avec succès une rébellion contre la cible"
+ INCITE_FAITH_REBELLION_SCHEME_DISCOVERY_DESC: "Vous n'êtes pas exposé pour avoir tenté d'inciter une rébellion"
+
+ # Réussite/Échec de la Machination
+ incite_faith_rebellion_scheme_success_title: "Rébellion Religieuse Incitée"
+ incite_faith_rebellion_scheme_success_desc: "Vous avez incité avec succès une rébellion religieuse contre [target.GetTitledFirstName] !"
+
+ incite_faith_rebellion_scheme_divinity_success_title: "Rébellion Religieuse Déclenchée"
+ incite_faith_rebellion_scheme_divinity_success_desc: "Votre dévot [owner.GetTitledFirstName] a incité avec succès une rébellion religieuse contre [target.GetTitledFirstName] !"
+
+ incite_faith_rebellion_scheme_failure_title: "Échec de l'Incitation à la Rébellion"
+ incite_faith_rebellion_scheme_failure_desc: "Votre tentative d'inciter une rébellion religieuse contre [target.GetTitledFirstName] a échoué."
+
+ incite_faith_rebellion_scheme_divinity_failure_title: "Échec du Déclenchement de la Rébellion"
+ incite_faith_rebellion_scheme_divinity_failure_desc: "Votre dévot [owner.GetTitledFirstName] a échoué à inciter une rébellion religieuse contre [target.GetTitledFirstName]."
+
+ # Machination Invalidée
+ incite_faith_rebellion_scheme_invalidated_title: "Machination de Rébellion Invalidée"
+
+ # Découverte de la Machination - Issue Fatale
+ incite_faith_rebellion_scheme_failed_death_title: "Dévot Capturé et Exécuté"
+ incite_faith_rebellion_scheme_failed_death_desc: "Votre dévot [owner.GetTitledFirstName] a été surpris en train d'inciter une rébellion contre [target.GetTitledFirstName], emprisonné, puis exécuté."
+
+ # Découverte de la Machination - Blessure
+ incite_faith_rebellion_scheme_failed_injury_title: "Dévot Capturé et Blessé"
+ incite_faith_rebellion_scheme_failed_injury_desc: "Votre dévot [owner.GetTitledFirstName] a été surpris en train d'inciter une rébellion contre [target.GetTitledFirstName], emprisonné, puis blessé lors de sa capture."
+
+ # Découverte de la Machination - Emprisonnement Uniquement
+ incite_faith_rebellion_scheme_failed_title: "Dévot Capturé"
+ incite_faith_rebellion_scheme_failed_desc: "Votre dévot [owner.GetTitledFirstName] a été surpris en train d'inciter une rébellion contre [target.GetTitledFirstName] et a été emprisonné."
+
+ # Machination : Construire un Temple
+ construct_temple_scheme: "Construire un Temple"
+ construct_temple_scheme_action: "Construire un Temple"
+ construct_temple_scheme_desc: "Je vais organiser les ressources et la main-d'œuvre nécessaires pour construire un temple dans l'un de mes comtés."
+ construct_temple_scheme_general_desc: "$construct_temple_scheme$ est une [personal_scheme|E] basée sur l'[stewardship|E], vous permettant de construire un temple dans l'un de vos comtés.\n\nLa réussite dépend principalement de votre compétence en [stewardship|E]. Ce n'est pas une [secret_scheme|E] et elle n'utilise pas d'[agents|E]."
+ CONSTRUCT_TEMPLE_SCHEME_SUCCESS_DESC: "A organisé avec succès la construction d'un temple"
+
+ # Réussite/Échec de la Machination
+ construct_temple_scheme_success_title: "Construction du Temple Entamée"
+ construct_temple_scheme_success_desc: "Vous avez organisé avec succès la construction d'un temple dans l'un de vos comtés !"
+
+ construct_temple_scheme_divinity_success_title: "Temple Construit par un Dévot"
+ construct_temple_scheme_divinity_success_desc: "Votre dévot [owner.GetTitledFirstName] a organisé avec succès la construction d'un temple pour votre confession !"
+
+ construct_temple_scheme_failure_title: "Échec de la Construction du Temple"
+ construct_temple_scheme_failure_desc: "Votre tentative d'organiser la construction d'un temple a échoué."
+
+ construct_temple_scheme_divinity_failure_title: "Échec de la Construction du Temple"
+ construct_temple_scheme_divinity_failure_desc: "Votre dévot [owner.GetTitledFirstName] a échoué à organiser la construction d'un temple."
+
+ # Machination Invalidée
+ construct_temple_scheme_invalidated_title: "Machination de Construction de Temple Invalidée"

@@ -1,0 +1,8 @@
+﻿l_french:
+ county_bless_interaction: "Bénédiction de Comté"
+ county_bless_interaction_desc: "Accordez une bénédiction sur les terres de [recipient.GetShortUINameNoTooltip], transformant des comtés jadis prospères en modèles de leur ancienne splendeur."
+ county_blessing_of_prosperity_option: "Bénédiction de la Prospérité"
+ county_blessing_of_growth_option: "Bénédiction de la Croissance"
+ county_blessing_of_defiance_option: "Bénédiction de la Défiance"
+ county_blessing_of_force_option: "Bénédiction de la Force"
+ title_effects: "#T [TARGET_TITLE.GetName] : #!"

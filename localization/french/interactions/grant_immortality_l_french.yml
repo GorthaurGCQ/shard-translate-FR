@@ -1,0 +1,9 @@
+﻿l_french:
+ grant_immortality_interaction: "Accorder l'Immortalité"
+ grant_immortality_interaction_desc: "Accordez à ce mortel un grand don - l'immortalité. Liez-le à votre puissance divine, et laissez-le soit revenir après chaque mort, soit devenir éternel et ne plus jamais vieillir - ou les deux !"
+ eternal_option: "[eternity|E]"
+ reborn_option: "[rebirth|E]"
+ true_immortal_option: "Véritable Immortalité - combinant l'[eternity|E] et la [rebirth|E]"
+ TRUE_IMMORTAL: "La Véritable Immortalité coûte plus cher !"
+
+ interaction_category_divine: "Interactions Divines"

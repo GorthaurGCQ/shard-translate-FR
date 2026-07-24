@@ -1,0 +1,16 @@
+﻿l_french:
+ create_army_interaction: "Créer une Armée"
+ create_army_interaction_desc: "Accordez à [recipient.GetShortUINameNoTooltip] une armée de guerriers divins pour le soutenir dans ses guerres."
+ levies_500_option: "Levées - 500"
+ levies_2500_option: "Levées - 2500"
+ divine_footmen_option: "Providents - 1 régiment"
+ divine_footmen_large_option: "Providents - 5 régiments"
+ divine_bowmen_option: "Archers Bénis - 1 régiment"
+ divine_bowmen_large_option: "Archers Bénis - 5 régiments"
+ divine_knights_option: "Cavaliers Bénis - 1 régiment"
+ divine_knights_large_option: "Cavaliers Bénis - 5 régiments"
+ divine_titan_option: "Titan"
+ DIVINE_ARMY: "Armée Divine"
+ BIG_REGIMENT: "Grande Armée"
+ TITAN: "Titan"
+ 

@@ -1,0 +1,15 @@
+﻿l_french:
+ prayer_management_interaction: "Gestion des [prayer|e]"
+ prayer_management_interaction_desc: "Gérez et contrôlez le nombre de prières que vous recevez."
+ less_prayers_option: "Décourager les mortels de vous prier."
+ normal_prayers_option: "Réinitialiser le nombre de prières à la normale."
+ more_prayers_option: "Encourager les mortels à vous prier."
+ trigger_devoted_option: "Obtenir un Dévot aléatoire immédiatement"
+ refuse_prayers_option: "Refuser automatiquement toutes les prières"
+ trigger_prayer_option: "Écouter une Prière Maintenant"
+ trigger_immediate_prayer: "Vous recevrez une prière immédiatement"
+ twice_as_many_prayers: "Vous recevrez deux fois plus de prières"
+ half_as_many_prayers: "Vous recevrez moitié moins de prières"
+ normal_prayers: "Vous recevrez la quantité de prières par défaut"
+ trigger_devoted: "Vous gagnerez immédiatement un nouveau [devoted|e]"
+ 

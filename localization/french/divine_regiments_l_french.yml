@@ -1,0 +1,15 @@
+﻿l_french:
+ #Types d'unités de troupes spéciales
+ monster: "[monster|E]"
+
+ divine_bowmen: "Archers Bénis"
+ divine_bowmen_flavor: "Des hommes bénis par une divinité pour manier l'arc, ils tirent avec une précision surnaturelle pour gagner la faveur de leur Dieu."
+
+ divine_armored_footmen: "Providents"
+ divine_armored_footmen_flavor: "Des protecteurs divins créés lorsqu'une Divinité bénit un mortel de la bénédiction de guerre - lui accordant une habileté et une robustesse surhumaines. Déployés sur les nombreux champs de bataille du divin, ils servent fidèlement."
+
+ divine_armored_horsemen: "Cavaliers Bénis"
+ divine_armored_horsemen_flavor: "Ces cavaliers sacrés chevauchent à l'appel du divin, montés sur des chevaux parfaits et intelligents."
+
+ divine_titan: "Titans"
+ divine_titan_flavor: "L'incarnation même de la colère d'une Divinité. La forme diffère pour chaque Divinité, mais chacune est une menace grande et puissante, capable de ruiner des cités."

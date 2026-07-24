@@ -1,0 +1,77 @@
+﻿l_french:
+ ruler_starts_heresy_tooltip: "[petitioner.GetShortUINameNoTooltip] déclenchera une Hérésie contre votre confession."
+ blessing_trice_tooltip: "[petitioner.GetShortUINameNoTooltip] sera béni trois fois."
+ divine_prayer.0001.title: "[prayer|e] : une pétition pour la bénédiction de guerre"
+ divine_prayer.0001.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - il souhaite votre bénédiction. La bénédiction de guerre, plus précisément, le pouvoir de mener et de remporter des batailles, de devenir un général digne des légendes."
+ divine_prayer.0001.a: "Exaucer le vœu de [petitioner.GetShortUINameNoTooltip] !"
+ divine_prayer.0001.b: "Accorder à [petitioner.GetShortUINameNoTooltip] trois fois la bénédiction demandée !"
+ divine_prayer.0001.d: "Refuser - votre pouvoir est mieux employé ailleurs."
+
+ divine_prayer.0002.title: "[prayer|e] : une pétition pour la bénédiction de l'or"
+ divine_prayer.0002.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - il souhaite votre bénédiction. La bénédiction de l'or, plus précisément, le pouvoir de gérer et d'agrandir un royaume, de devenir un intendant digne des légendes."
+
+ divine_prayer.0003.title: "[prayer|e] : une pétition pour la bénédiction de la duperie"
+ divine_prayer.0003.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - il souhaite votre bénédiction. La bénédiction de la duperie, plus précisément, le pouvoir de comploter et d'assassiner, de devenir un intrigant digne des légendes."
+
+ divine_prayer.0004.title: "[prayer|e] : une pétition pour la bénédiction de l'amour"
+ divine_prayer.0004.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - il souhaite votre bénédiction. La bénédiction de l'amour, plus précisément, le pouvoir d'inspirer et de captiver, de devenir un chef digne des légendes."
+
+ divine_prayer.0005.title: "[prayer|e] : une pétition pour la bénédiction de la vitesse"
+ divine_prayer.0005.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - il souhaite votre bénédiction. La bénédiction de la vitesse, plus précisément, le pouvoir de pourchasser et de déborder l'ennemi, de devenir un chasseur digne des légendes - qu'il s'agisse d'hommes ou de bêtes."
+
+ divine_prayer.0006.title: "[prayer|e] : une pétition pour la bénédiction de la bataille"
+ divine_prayer.0006.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - il souhaite votre bénédiction. La bénédiction de la bataille, plus précisément, le pouvoir de dominer et de vaincre l'ennemi, de devenir un guerrier digne des légendes."
+
+ divine_prayer.0007.title: "[prayer|e] : une pétition pour la bénédiction de l'esprit"
+ divine_prayer.0007.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - il souhaite votre bénédiction. La bénédiction de l'esprit, plus précisément, le pouvoir de se maîtriser et de se développer soi-même, de devenir un érudit digne des légendes."
+
+ divine_prayer.1000.title: "[prayer|e] : une pétition pour l'immortalité"
+ divine_prayer.1000.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - ce mortel souhaite cesser de l'être - à la place, [petitioner.GetName] souhaite devenir immortel - l'un de vos élus impérissables. Transcender la mortalité, la fragilité et la mort n'est pas une mince affaire, mais cela est en votre pouvoir - si vous le choisissez."
+ divine_prayer.1000.a: "Reforger l'âme de [petitioner.GetShortUINameNoTooltip] et accorder la [rebirth|e]"
+ divine_prayer.1000.b: "Rendre ce mortel impérissable, en lui accordant l'[eternity|e]"
+ divine_prayer.1000.c: "Offrir à [petitioner.GetShortUINameNoTooltip] le plus grand des dons - la véritable immortalité."
+ divine_prayer.1000.d: "Refuser - votre pouvoir est mieux employé ailleurs."
+
+ divine_prayer.2000.title: "[prayer|e] : une pétition pour l'intellect"
+ divine_prayer.2000.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - ce mortel veut s'améliorer, être meilleur. Il désire votre aide pour développer son esprit, le rendant plus intelligent que ses semblables."
+ divine_prayer.2000.a: "Accorder à [petitioner.GetShortUINameNoTooltip] ce qu'il souhaite."
+ divine_prayer.2000.b: "Offrir généreusement plus que ce que le mortel a demandé."
+ divine_prayer.2000.c: "Forger [petitioner.GetShortUINameNoTooltip] en un modèle d'intellect."
+ divine_prayer.2000.d: "Refuser - votre pouvoir est mieux employé ailleurs."
+
+ divine_prayer.2001.title: "[prayer|e] : une pétition pour la beauté"
+ divine_prayer.2001.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - ce mortel veut s'améliorer, être meilleur. Il désire votre aide pour devenir beau, séduisant et pour contrôler les autres."
+ divine_prayer.2001.a: "Accorder à [petitioner.GetShortUINameNoTooltip] ce qu'il souhaite."
+ divine_prayer.2001.b: "Offrir généreusement plus que ce que le mortel a demandé."
+ divine_prayer.2001.c: "Forger [petitioner.GetShortUINameNoTooltip] en un modèle de beauté."
+ divine_prayer.2001.d: "Refuser - votre pouvoir est mieux employé ailleurs."
+
+ divine_prayer.2002.title: "[prayer|e] : une pétition pour le physique"
+ divine_prayer.2002.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - ce mortel veut s'améliorer, être meilleur. Il désire votre aide pour faire évoluer son corps, devenant plus robuste et plus grand."
+ divine_prayer.2002.a: "Accorder à [petitioner.GetShortUINameNoTooltip] ce qu'il souhaite."
+ divine_prayer.2002.b: "Offrir généreusement plus que ce que le mortel a demandé."
+ divine_prayer.2002.c: "Forger [petitioner.GetShortUINameNoTooltip] en un modèle de physique."
+ divine_prayer.2002.d: "Refuser - votre pouvoir est mieux employé ailleurs."
+
+ divine_prayer.2003.title: "[prayer|e] : une pétition pour la force"
+ divine_prayer.2003.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - ce mortel veut s'améliorer, être meilleur. Il désire votre aide pour développer ses muscles, gagnant en force et en puissance."
+ divine_prayer.2003.a: "Accorder à [petitioner.GetShortUINameNoTooltip] ce qu'il souhaite."
+ divine_prayer.2003.d: "Refuser - votre pouvoir est mieux employé ailleurs."
+
+ divine_prayer.2004.title: "[prayer|e] : une pétition pour la fertilité"
+ divine_prayer.2004.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - ce mortel veut s'améliorer, être meilleur. Il désire votre aide pour accroître sa fertilité, et pour avoir des enfants."
+ divine_prayer.2004.a: "Accorder à [petitioner.GetShortUINameNoTooltip] ce qu'il souhaite."
+ divine_prayer.2004.d: "Refuser - votre pouvoir est mieux employé ailleurs."
+
+ divine_prayer.2005.title: "[prayer|e] : une pétition pour la guérison"
+ divine_prayer.2005.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - ce mortel souffre d'un mal, que ce soit une blessure ou une maladie. Il implore votre aide pour retrouver la santé - un exploit que vous pouvez accomplir, si vous le souhaitez."
+ divine_prayer.2005.a: "Accorder à [petitioner.GetShortUINameNoTooltip] ce qu'il souhaite."
+ divine_prayer.2005.d: "Refuser - votre pouvoir est mieux employé ailleurs."
+
+ divine_prayer.3000.title: "[prayer|e] : une pétition pour des armées"
+ divine_prayer.3000.desc: "Un appel résonne dans l'éternité - votre nom a été invoqué. Votre attention se tourne vers le monde des mortels, où vous trouvez [petitioner.GetName] en pleine prière rituelle. Le mortel a réussi à capter votre attention, mais pourquoi ?\n\nBientôt, ce qu'il désire devient clair - ce mortel a besoin de renfort pour ses guerres, et implore votre aide pour l'obtenir - un exploit que vous pouvez accomplir, si vous le souhaitez."
+ divine_prayer.3000.a: "Envoyer des Providents, les guerriers inébranlables."
+ divine_prayer.3000.b: "Envoyer des Archers, les tireurs d'élite au regard d'aigle."
+ divine_prayer.3000.c: "Envoyer des Cavaliers Bénis, les chevaliers rayonnants."
+ divine_prayer.3000.d: "Envoyer le Titan, le monstre terrible."
+ divine_prayer.3000.e: "Refuser - votre pouvoir est mieux employé ailleurs."

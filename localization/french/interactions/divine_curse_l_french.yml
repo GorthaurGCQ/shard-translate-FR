@@ -1,0 +1,13 @@
+﻿l_french:
+ curse_house_interaction: "Maudire la Maison"
+ curse_house_interaction_desc: "Abattez une terrible malédiction sur chaque membre vivant de la maison de [recipient.GetShortUINameNoTooltip], liant leur destin collectif à un malheur de votre choix."
+ curse_house_no_divinity_in_house: "Aucun membre de cette maison ne peut être une [divinity|E] — à moins d'être un [prophet|E]"
+ curse_interaction: "Maudire"
+ curse_interaction_desc: "Jetez une terrible malédiction sur [recipient.GetShortUINameNoTooltip], liant son destin à un malheur de votre choix."
+ curse_of_defeat_option: "Malédiction de la Défaite"
+ curse_of_loss_option: "Malédiction de la Perte"
+ curse_of_deceit_option: "Malédiction de la Duperie"
+ curse_of_hate_option: "Malédiction de la Haine"
+ curse_of_sand_option: "Malédiction du Sable"
+ curse_of_battle_option: "Malédiction de la Bataille"
+ curse_of_mind_option: "Malédiction de l'Esprit"

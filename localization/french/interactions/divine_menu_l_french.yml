@@ -1,0 +1,4 @@
+﻿l_french:
+ divine_menu_interaction: "Menu Divin"
+ divine_menu_interaction_desc: "Ouvre le menu divin, permettant de voir les [devoted|E] de la cible"
+ opens_divine_menu_tooltip: "Ouvre le menu divin, permettant de voir les [devoted|E] de la cible"

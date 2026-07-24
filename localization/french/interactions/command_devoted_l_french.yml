@@ -1,0 +1,21 @@
+﻿l_french:
+ # Interaction Commander un Dévot
+ command_devoted_interaction: "Commander un Dévot"
+ command_devoted_interaction_desc: "Ordonnez à votre fidèle dévot d'entreprendre une machination contre une cible - choisissez la cible comme destinataire. Il y a un risque, et le dévot pourrait être emprisonné, voire tué, s'il est découvert"
+
+ # Options d'Envoi
+ command_construct_temple_option: "Construire un Temple"
+ command_construct_temple_option_tooltip: "Lui ordonner d'organiser la construction d'un temple dans l'un de ses comtés"
+
+ command_convert_county_option: "Convertir un Comté"
+ command_convert_county_option_tooltip: "Lui ordonner de convertir secrètement l'un des comtés de la cible à votre confession"
+
+ command_incite_rebellion_option: "Inciter une Rébellion"
+ command_incite_rebellion_option_tooltip: "Lui ordonner d'inciter une rébellion contre le souverain cible"
+
+ command_make_pray_option: "Faire Prier"
+ command_make_pray_option_tooltip: "Lui ordonner d'influencer la cible pour qu'elle vous prie"
+
+ # Notification de Réussite
+ command_devoted_interaction_success_title: "Dévot Commandé"
+ command_devoted_interaction_success_desc: "Vous avez ordonné à votre dévot fidèle de commencer sa machination"
